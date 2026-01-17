@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f2ef;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  background: #0a66c2;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 5px 8px;
+  border-radius: 3px;
+}
+
+.nav-left input {
+  padding: 6px 10px;
+  width: 220px;
+}
+
+.nav-center {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  cursor: pointer;
+  color: #666;
+}
+
+.nav-item.active {
+  color: #000;
+  border-bottom: 2px solid #000;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.premium {
+  background: none;
+  border: 1px solid #915907;
+  color: #915907;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: grid;
+  grid-template-columns: 260px 1fr 300px;
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+/* LEFT SIDEBAR */
+.left-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+.profile-bg {
+  height: 60px;
+  background: #cfd9de;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  background: #aaa;
+  border-radius: 50%;
+  margin: -35px auto 10px;
+}
+
+.profile-card button {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.stats, .premium-box, .left-links {
+  background: #fff;
+  padding: 10px;
+}
+
+/* FEED */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post-box, .post {
+  background: #fff;
+  padding: 15px;
+}
+
+.post-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.post-header {
+  display: flex;
+  gap: 10px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #bbb;
+  border-radius: 50%;
+}
+
+.post-text {
+  margin: 10px 0;
+}
+
+.post-image {
+  height: 320px;
+  background: #010901;
+  border-radius: 50%;
+}
+
+/* RIGHT SIDEBAR */
+.right-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.news, .ad-box {
+  background: #fff;
+  padding: 15px;
+}
+
+.news ul {
+  margin-top: 10px;
+}
+
+.news li {
+  margin-bottom: 8px;
+}
